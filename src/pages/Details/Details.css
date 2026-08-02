@@ -1,0 +1,110 @@
+.details {
+  min-height: 100vh;
+}
+
+.details__banner {
+  min-height: 70vh;
+  background-size: cover;
+  background-position: center top;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 40px;
+}
+
+.details__banner-content {
+  padding: 0 4%;
+  max-width: 700px;
+  color: #fff;
+}
+
+.details__banner-content h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.details__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 16px;
+}
+
+.details__rating {
+  color: #f5c518;
+  font-weight: 700;
+}
+
+.details__overview {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e2e2e2;
+  margin-bottom: 20px;
+}
+
+.details__trailer-btn {
+  display: inline-block;
+  background: #e50914;
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.details__trailer-embed {
+  padding: 30px 4%;
+  background: #000;
+}
+
+.details__cast {
+  padding: 30px 4%;
+}
+
+.details__cast h2 {
+  color: #fff;
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+}
+
+.details__cast-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 16px;
+}
+
+.details__cast-card {
+  text-align: center;
+  color: #ccc;
+  font-size: 13px;
+}
+
+.details__cast-card img,
+.details__cast-placeholder {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 8px;
+}
+
+.details__cast-placeholder {
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.details__cast-card p {
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+.details__cast-card span {
+  color: #888;
+  font-size: 12px;
+}

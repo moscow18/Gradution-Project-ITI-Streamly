@@ -1,0 +1,57 @@
+.movie-row {
+  margin: 30px 0;
+  padding: 0 4%;
+}
+
+.movie-row__title {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.movie-row__wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.movie-row__track {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0 20px;
+  scrollbar-width: none;
+}
+
+.movie-row__track::-webkit-scrollbar {
+  display: none;
+}
+
+.movie-row__arrow {
+  position: absolute;
+  top: 0;
+  bottom: 20px;
+  z-index: 10;
+  background: rgba(11,11,15,0.6);
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  width: 40px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.movie-row__wrapper:hover .movie-row__arrow {
+  opacity: 1;
+}
+
+.movie-row__arrow--left {
+  left: 0;
+}
+
+.movie-row__arrow--right {
+  right: 0;
+}

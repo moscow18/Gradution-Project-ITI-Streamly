@@ -1,0 +1,47 @@
+.page-grid {
+  padding: 110px 4% 60px;
+  min-height: 80vh;
+}
+
+.page-grid__heading {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+.page-grid__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 16px;
+}
+
+.page-grid__loadmore {
+  display: block;
+  margin: 40px auto 0;
+  padding: 12px 32px;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.page-grid__loadmore:hover {
+  opacity: 0.85;
+}
+
+.page-grid__empty {
+  color: #999;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .page-grid__grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}

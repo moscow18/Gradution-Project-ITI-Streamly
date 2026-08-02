@@ -1,0 +1,23 @@
+.footer {
+  padding: 40px 4%;
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  border-top: 1px solid #1f1f1f;
+  margin-top: 40px;
+}
+
+.footer span {
+  color: #e50914;
+  font-weight: 700;
+}
+
+.footer a {
+  color: #aaa;
+}
+
+.footer__disclaimer {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #555;
+}

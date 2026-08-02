@@ -1,0 +1,124 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 4%;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent);
+}
+
+.navbar--scrolled {
+  background-color: #0b0b0f;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.6);
+}
+
+.navbar__left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar__logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar__logo span {
+  color: #e50914;
+}
+
+.navbar__links {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__links a {
+  color: #d2d2d2;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar__links a:hover {
+  color: #fff;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar__search {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.navbar__search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  padding: 8px 10px;
+  width: 180px;
+  font-size: 14px;
+}
+
+.navbar__search button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.navbar__burger {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .navbar__links {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #0b0b0f;
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+    gap: 16px;
+  }
+
+  .navbar__links--open {
+    display: flex;
+  }
+
+  .navbar__search input {
+    width: 110px;
+  }
+
+  .navbar__burger {
+    display: block;
+  }
+}
